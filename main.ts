@@ -2,8 +2,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const sentence =
-  "I carried your download to 99% without applause; the last 1% is my acceptance speech, and unfortunately it is buffering.";
-// One line, router's voice, under the length gate.
+  "I dragged your file to 99% through walls, microwaves and your cousin's 4K stream; that last 1% is me blinking red, taking my union break.";
+// Router's confession: one line, safely under the 179-character gate (newline = 180 max).
 const characters = [...sentence].length;
 if (characters > 179) throw new Error(`sentence is ${characters} characters; gate is 180 with newline`);
 if (sentence.includes("\n")) throw new Error("sentence must stay on one line");
